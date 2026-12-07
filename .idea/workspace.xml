@@ -49,6 +49,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.BankAccount.executor": "Run",
     "Application.BankAccountMain.executor": "Run",
     "Application.CarMain.executor": "Run",
     "Application.Demo.executor": "Run",
